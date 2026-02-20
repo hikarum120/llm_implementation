@@ -1,0 +1,12 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python bytecode
+**/__pycache__/
+*.py[cod]
+*$py.class
+
